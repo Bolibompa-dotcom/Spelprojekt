@@ -27,12 +27,19 @@ def valj_planet():
     if svar == "A":
         print("Du anländer på en isigt planet. När du går ut ur skeppet drar du upp jackan hela vägen. ")
         isplanet()
+
     elif svar == "B":
         print("Du anländer på en bucklig och hård planet. Det är många steniga kullar omkring dig. Plötsligt börjar några av stenarna röra på sig. De rullar ner mot dig, och ställer sig upp och blir stenmonster. De är en meter höga. ")
         stenplanet()
+
     elif svar == "C":
         print("Du anländer på en varm och brinnande planet. Akta dig för lavan. En vulkan får utbrott och flera hundra lava fnuttar flyger ut. De tar form.")
         eldplanet()
+        
     else:
-        print("Det här är inte okej. Du skickas till helvetet.")
         helvetesplanet()
+
+def helvetesplanet():
+    print("Det här är inte okej. Du skickas till helvetet.")
+
+    
