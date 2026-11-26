@@ -1,6 +1,8 @@
 #STORYLINE...
 from modul_planet import *
 import modul_demo 
+inventory = []
+max_vapen = 3
 
 # modul_demo.print_slow("Du är den utvalde.")
 # modul_demo.print_slow("Universum behöver din hjälp.")
@@ -17,24 +19,28 @@ import modul_demo
 #     except:
 #         print("Något gick fel.")
 
+
+def valj_planet():
+    svar = input("Välj A, B, eller C: ").upper()
+    if svar == "A":
+        isplanet()
+
+    elif svar == "B":
+        stenplanet()
+
+    elif svar == "C":
+        eldplanet()
+
+    else: 
+        print("Ogilltigt val, försök igen!")
+
+def helvetesplanet():
+        print("Det här är inte okej. Du skickas till helvetet.")
+
+    
 modul_demo.print_slow("Du måste göra ett val. Det finns inga bra eller dåliga val, bara konsekvenser. Vilken planet vill du börja på?")
 print("[A]: Isplaneten" \
 " [B]: Stenplaneten" \
-" [C]: Vulkanplaneten")   
+" [C]: Eldplaneten")   
 
-def valj_planet():
-    svar = input("Välj A, B, eller C:").upper()
-    if svar == "A":
-        isplanet()
-    elif svar == "B":
-        stenplanet()
-    elif svar == "C":
-        eldplanet()
-    else: 
-        print("Ogilltigt val, försök igen!")
-        valj_planet()
-
-def helvetesplanet():
-    print("Det här är inte okej. Du skickas till helvetet.")
-
-    
+valj_planet()
